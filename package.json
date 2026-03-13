@@ -1,0 +1,20 @@
+{
+    "name": "prisma",
+    "version": "1.0.0",
+    "description": "",
+    "main": "app.mjs",
+    "scripts": {
+        "dev": "nodemon --env-file=.env"
+    },
+    "dependencies": {
+        "@prisma/adapter-mariadb": "^7.5.0",
+        "@prisma/client": "^7.5.0",
+        "dotenv": "^17.3.1",
+        "express": "^5.2.1",
+        "prisma": "^7.5.0"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "module"
+}
